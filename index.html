@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dexygold World Fashion & Accessories</title>
+<meta name="description" content="Visual storefront prototype for Dexygold World Fashion & Accessories.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<p class="announce">Worldwide shipping from the United Kingdom</p>
+<header>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="logo" href="#/"><b>Dexygold</b><span>World Fashion &amp; Accessories</span></a>
+  <button class="basket" data-toast="The basket opens here in the live store">Basket</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#/">Home</a><a href="#/shop">Shop All</a><a href="#/shop/clothing">Clothing</a><a href="#/shop/handbags">Bags</a><a href="#/shop/shoes">Shoes</a><a href="#/shop/jewellery">Jewellery</a><a href="#/shop/accessories">Accessories</a><a href="#/contact">Contact</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer>
+  <div class="wrap foot">
+    <div><a class="logo" href="#/"><b>Dexygold</b><span>World Fashion &amp; Accessories</span></a><p>Elegant fashion for the United Kingdom and the world.</p></div>
+    <div><h2>Shop</h2><a href="#/shop/womens-clothing">Women</a><a href="#/shop/mens-clothing">Men</a><a href="#/shop/handbags">Handbags</a><a href="#/shop/shoes">Shoes</a><a href="#/shop/jewellery">Jewellery</a></div>
+    <div><h2>Company</h2><a href="#/about">About Us</a><a href="#/contact">Contact Us</a></div>
+    <div><h2>Policies</h2><a href="#/policy/delivery">Delivery</a><a href="#/policy/returns">Returns &amp; Refunds</a><a href="#/policy/privacy">Privacy Policy</a><a href="#/policy/terms">Terms &amp; Conditions</a></div>
+  </div>
+  <p class="legal">Design prototype. Products, prices and availability are for demonstration only. Photography: Unsplash.</p>
+</footer>
+<div class="toast" role="status"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
